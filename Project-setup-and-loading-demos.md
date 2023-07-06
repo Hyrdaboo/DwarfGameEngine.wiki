@@ -1,3 +1,4 @@
+# Getting Started
 First go to <a href="https://github.com/Hyrdaboo/DwarfGameEngine/releases">releases</a> and download the latest release. How to setup your project obviously depends on your IDE you are using but in this tutorial I'll be using eclipse. <br>
 * Extract the archive somewhere on your computer
 * Open up eclipse
@@ -7,6 +8,7 @@ First go to <a href="https://github.com/Hyrdaboo/DwarfGameEngine/releases">relea
 <img src="https://github.com/Hyrdaboo/DwarfGameEngine/assets/67780454/627774de-1b93-4373-ab2d-aaf560fdd29c">
 </p>
 
+# Configuring build path
 * Right click on your project and click <strong>Build Path > Configure build path</strong>
 * In the libraries tab click on <strong>Add External JARs</strong>
 
