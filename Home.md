@@ -4,10 +4,6 @@ DwarfGameEngine is a software renderer/game engine that supports basic functiona
 ## How do I use it?
 You can get started with this wiki and if you wanna learn more you can use the demos provided with the engine and you can always modify my code to suit your own needs.
 
-## Shortcuts
-* [Project Setup](https://github.com/Hyrdaboo/DwarfGameEngine/wiki/Project-setup-and-loading-demos)
-* [Hello World](https://github.com/Hyrdaboo/DwarfGameEngine/wiki/Hello-World)
-
 ## Full feature list
 * Application
   * Customizable resolution
